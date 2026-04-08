@@ -1,0 +1,12 @@
+============================= test session starts =============================
+collecting ... collected 6 items
+
+tests/test_checkout.py::TestCheckoutFlow::test_complete_checkout PASSED  [ 16%]
+tests/test_inventory.py::TestInventory::test_sort_low_to_high PASSED     [ 33%]
+tests/test_login.py::TestLogin::test_valid_login PASSED                  [ 50%]
+tests/test_login.py::TestLogin::test_locked_out_user_login PASSED        [ 66%]
+tests/test_login.py::TestLogin::test_multiple_logins[standard_user-secret_sauce-True] PASSED [ 83%]
+tests/test_login.py::TestLogin::test_multiple_logins[locked_out_user-secret_sauce-False] PASSED [100%]
+
+-- Generated html report: file:///D:/Games/Selenium%20automation/report.html --
+============================= 6 passed in 32.60s ==============================

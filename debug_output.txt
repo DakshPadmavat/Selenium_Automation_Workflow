@@ -1,0 +1,3 @@
+Cart URL: https://www.saucedemo.com/cart.html
+Checkout button found: Checkout
+After checkout click URL: https://www.saucedemo.com/cart.html
